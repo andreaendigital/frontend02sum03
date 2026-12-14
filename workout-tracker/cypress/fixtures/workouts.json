@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Cardio Intenso",      "duration": 45, "category": "cardio",        "level": "intermedio"  },
+  { "id": 2, "title": "Fuerza Total",         "duration": 60, "category": "fuerza",        "level": "avanzado"    },
+  { "id": 3, "title": "Yoga y Flexibilidad",  "duration": 30, "category": "flexibilidad",  "level": "principiante"},
+  { "id": 4, "title": "HIIT Quema Grasa",     "duration": 40, "category": "cardio",        "level": "avanzado"    },
+  { "id": 5, "title": "Pesas Principiante",   "duration": 50, "category": "fuerza",        "level": "principiante"},
+  { "id": 6, "title": "Pilates Core",         "duration": 35, "category": "flexibilidad",  "level": "intermedio"  }
+]

@@ -1,0 +1,49 @@
+# Dependencias
+node_modules/
+
+# Build de producción
+dist/
+build/
+
+# Variables de entorno (nunca subir secretos)
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Cobertura de tests
+coverage/
+
+# Cypress: videos y screenshots generados (opcionales, pesados)
+cypress/videos/
+cypress/screenshots/
+
+# Cache de herramientas
+.cache/
+.vite/
+.eslintcache
+.oxlintcache
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.tgz
+*.zip

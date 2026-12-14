@@ -1,0 +1,59 @@
+/* =============================================
+   VARIABLES DE COLOR - Paleta morado/violeta
+   ============================================= */
+:root {
+  --purple-50:  #f5f3ff;
+  --purple-100: #ede9fe;
+  --purple-200: #ddd6fe;
+  --purple-300: #c4b5fd;
+  --purple-400: #a78bfa;
+  --purple-500: #8b5cf6;
+  --purple-600: #7c3aed;
+  --purple-700: #6d28d9;
+  --purple-800: #5b21b6;
+  --purple-900: #4c1d95;
+
+  --violet-400: #a855f7;
+  --violet-500: #9333ea;
+  --violet-600: #7e22ce;
+
+  --bg-dark:    #0f0a1e;
+  --bg-card:    #1a1030;
+  --bg-surface: #231544;
+  --text-main:  #f3f0ff;
+  --text-muted: #c4b5fd;
+  --border:     #3b2370;
+
+  --green:  #34d399;
+  --yellow: #fbbf24;
+  --red:    #f87171;
+  --white:  #ffffff;
+
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+/* =============================================
+   RESET / BASE
+   ============================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+ul { list-style: none; }
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}

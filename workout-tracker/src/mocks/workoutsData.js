@@ -1,0 +1,103 @@
+// Datos mock para la API REST - Lista de entrenamientos
+export const workoutsList = [
+  { id: 1, title: 'Cardio Intenso', duration: 45, category: 'cardio', level: 'intermedio' },
+  { id: 2, title: 'Fuerza Total', duration: 60, category: 'fuerza', level: 'avanzado' },
+  { id: 3, title: 'Yoga y Flexibilidad', duration: 30, category: 'flexibilidad', level: 'principiante' },
+  { id: 4, title: 'HIIT Quema Grasa', duration: 40, category: 'cardio', level: 'avanzado' },
+  { id: 5, title: 'Pesas Principiante', duration: 50, category: 'fuerza', level: 'principiante' },
+  { id: 6, title: 'Pilates Core', duration: 35, category: 'flexibilidad', level: 'intermedio' },
+];
+
+// Datos mock para la API GraphQL - Detalles de cada entrenamiento
+export const workoutsDetails = {
+  1: {
+    id: 1,
+    title: 'Cardio Intenso',
+    description: 'Entrenamiento cardiovascular de alta intensidad para mejorar la resistencia.',
+    calories: 450,
+    exercises: [
+      { name: 'Saltos de tijera', sets: 3, reps: 20, duration: '30s' },
+      { name: 'Trote en el lugar', sets: 3, reps: null, duration: '1min' },
+      { name: 'Mountain climbers', sets: 3, reps: 15, duration: '45s' },
+      { name: 'Burpees', sets: 3, reps: 10, duration: '1min' },
+    ],
+    equipment: ['Ninguno'],
+    muscleGroups: ['piernas', 'core', 'gluteos'],
+    instructor: 'Carlos Rodriguez',
+  },
+  2: {
+    id: 2,
+    title: 'Fuerza Total',
+    description: 'Rutina completa de fuerza para desarrollar musculo y potencia.',
+    calories: 380,
+    exercises: [
+      { name: 'Sentadillas', sets: 4, reps: 12, duration: '2min' },
+      { name: 'Press de banca', sets: 4, reps: 10, duration: '2min' },
+      { name: 'Peso muerto', sets: 3, reps: 8, duration: '2min' },
+      { name: 'Pull-ups', sets: 3, reps: 8, duration: '2min' },
+    ],
+    equipment: ['Barra', 'Mancuernas', 'Banco'],
+    muscleGroups: ['pecho', 'espalda', 'piernas', 'core'],
+    instructor: 'Ana Martinez',
+  },
+  3: {
+    id: 3,
+    title: 'Yoga y Flexibilidad',
+    description: 'Sesion de yoga para mejorar la flexibilidad y la paz mental.',
+    calories: 150,
+    exercises: [
+      { name: 'Guerrero I', sets: 2, reps: null, duration: '1min' },
+      { name: 'Postura del arbol', sets: 2, reps: null, duration: '45s' },
+      { name: 'Perro boca abajo', sets: 3, reps: null, duration: '30s' },
+      { name: 'Postura del nino', sets: 2, reps: null, duration: '1min' },
+    ],
+    equipment: ['Esterilla de yoga'],
+    muscleGroups: ['flexibilidad', 'core', 'equilibrio'],
+    instructor: 'Laura Sanchez',
+  },
+  4: {
+    id: 4,
+    title: 'HIIT Quema Grasa',
+    description: 'Entrenamiento intervalico de alta intensidad para quemar grasa.',
+    calories: 520,
+    exercises: [
+      { name: 'Sprint en el lugar', sets: 5, reps: null, duration: '20s' },
+      { name: 'Sentadillas con salto', sets: 5, reps: 10, duration: '15s' },
+      { name: 'Flexiones explosivas', sets: 4, reps: 8, duration: '15s' },
+      { name: 'Saltos al cajon', sets: 4, reps: 10, duration: '20s' },
+    ],
+    equipment: ['Cajon pliometrico'],
+    muscleGroups: ['piernas', 'gluteos', 'core', 'pecho'],
+    instructor: 'Miguel Fernandez',
+  },
+  5: {
+    id: 5,
+    title: 'Pesas Principiante',
+    description: 'Introduccion al entrenamiento con pesas para comenzar en el gimnasio.',
+    calories: 280,
+    exercises: [
+      { name: 'Curl de biceps', sets: 3, reps: 12, duration: '1min' },
+      { name: 'Press de hombros', sets: 3, reps: 10, duration: '1min' },
+      { name: 'Extension de triceps', sets: 3, reps: 12, duration: '1min' },
+      { name: 'Remo con mancuerna', sets: 3, reps: 10, duration: '1min' },
+    ],
+    equipment: ['Mancuernas'],
+    muscleGroups: ['biceps', 'triceps', 'hombros', 'espalda'],
+    instructor: 'Pedro Garcia',
+  },
+  6: {
+    id: 6,
+    title: 'Pilates Core',
+    description: 'Entrenamiento de pilates enfocado en fortalecer el core.',
+    calories: 200,
+    exercises: [
+      { name: 'The Hundred', sets: 1, reps: 100, duration: '2min' },
+      { name: 'Roll Up', sets: 3, reps: 8, duration: '1min' },
+      { name: 'Leg Circles', sets: 2, reps: 10, duration: '1min' },
+      { name: 'Teaser', sets: 3, reps: 6, duration: '1min' },
+    ],
+    equipment: ['Esterilla', 'Pelota de pilates'],
+    muscleGroups: ['core', 'abdomen', 'espalda baja'],
+    instructor: 'Sofia Lopez',
+  },
+};
