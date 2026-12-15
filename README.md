@@ -238,23 +238,29 @@ npm install
 
 Frontend: 
 
+
 <img width="1545" height="984" alt="Captura de pantalla 2026-12-14 214626" src="https://github.com/user-attachments/assets/d6d18732-8a09-4062-a96a-2938e001c9b9" />
+
 
 <img width="920" height="890" alt="Captura de pantalla 2026-12-14 214707" src="https://github.com/user-attachments/assets/1e0975e8-2229-4d0f-a43e-9497a86336f8" />
 
 Test:
 
-<img width="432" height="215" alt="Captura de pantalla 2026-12-14 210624" src="https://github.com/user-attachments/assets/038dcc47-33db-4e2c-b70f-231f350c3765" />
 
 <img width="459" height="181" alt="Captura de pantalla 2026-12-14 195907" src="https://github.com/user-attachments/assets/4669800a-f76e-4867-af54-a6018dadc7a0" />
 
+
 <img width="485" height="196" alt="Captura de pantalla 2026-12-14 195919" src="https://github.com/user-attachments/assets/a50ae50d-5451-47f4-b25b-e0010fe327e0" />
+
 
 Api Mock: 
 
+
 <img width="425" height="790" alt="Captura de pantalla 2026-12-14 210548" src="https://github.com/user-attachments/assets/62fc331e-148e-4dc9-a05b-f1df707d1bcc" />
 
+
 <img width="853" height="950" alt="Captura de pantalla 2026-12-14 210556" src="https://github.com/user-attachments/assets/d8bcb225-4c83-4d23-b25d-5db93eb7100b" />
+
 
 <img width="432" height="215" alt="Captura de pantalla 2026-12-14 210624" src="https://github.com/user-attachments/assets/f6464560-2d30-438f-9f74-c9ea7be77033" />
 
